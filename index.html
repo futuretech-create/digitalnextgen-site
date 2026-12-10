@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DigitalNextGen | 4K Interactive Flat Panels &amp; Smart Display Solutions</title>
+  <meta name="description" content="DigitalNextGen manufactures and supplies 4K UHD Zero-Bonding Interactive Flat Panels (65&quot;, 75&quot;, 86&quot;, 98&quot;), OPS Mini PCs, Digital Podiums, Kiosks, and Smart Classroom Solutions across India." />
+  <meta name="keywords" content="DigitalNextGen, digitalnextgen.shop, Interactive Flat Panel, Digital Board for Teaching, Smart Classroom Panel, 75 inch Interactive Panel, IFPD Manufacturer India" />
+  <meta property="og:title" content="DigitalNextGen — Next-Gen 4K Interactive Flat Panels" />
+  <meta property="og:description" content="Upgrade classrooms and corporate boardrooms with 4K UHD Interactive Flat Panels from DigitalNextGen." />
+  <meta property="og:url" content="https://digitalnextgen.shop" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #060b19;
+      --bg-card: #0f172a;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --accent: #06b6d4;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --surface: #f8fafc;
+      --white: #ffffff;
+      --success: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Strip */
+    .top-strip {
+      background: linear-gradient(90deg, #060b19 0%, #1e3a8a 50%, #060b19 100%);
+      color: #e2e8f0;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 9px 16px;
+      letter-spacing: 0.2px;
+    }
+
+    .top-strip strong {
+      color: #38bdf8;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+    }
+
+    .logo-text span {
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .nav-menu a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 11px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #1d4ed8);
+      color: white;
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(37, 99, 235, 0.34);
+    }
+
+    .btn-dark {
+      background: #0f172a;
+      color: white;
+    }
+
+    .btn-dark:hover {
+      background: #1e293b;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .mobile-btn {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* Hero Section - Dark Flagship Hardware Aesthetic */
+    .hero {
+      background: radial-gradient(circle at 80% 20%, #172554 0%, #060b19 62%);
+      color: white;
+      padding: 72px 0 84px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.08fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: #38bdf8;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 46px;
+      line-height: 1.14;
+      font-weight: 800;
+      letter-spacing: -1.1px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #60a5fa, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      color: #cbd5e1;
+      font-size: 16.5px;
+      margin-bottom: 30px;
+      max-width: 530px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .hero-specs-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 22px;
+    }
+
+    .hero-spec strong {
+      display: block;
+      font-size: 18px;
+      color: #38bdf8;
+    }
+
+    .hero-spec span {
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    /* Interactive Live 4K IFPD Hardware Simulator */
+    .ifpd-bezel {
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 3px solid #334155;
+      border-radius: 22px;
+      padding: 14px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255,255,255,0.06);
+    }
+
+    .ifpd-screen {
+      background: #0b1222;
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1px solid #1e293b;
+    }
+
+    .ifpd-topbar {
+      background: #131c31;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #94a3b8;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      margin-right: 6px;
+    }
+
+    .ifpd-stage {
+      min-height: 315px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Whiteboard Canvas Mode */
+    .wb-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 7px 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+
+    .color-dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .c-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    .c-dot.active {
+      border-color: white;
+      transform: scale(1.15);
+    }
+
+    .clear-wb {
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #liveBoard {
+      width: 100%;
+      height: 225px;
+      background: radial-gradient(circle, #172033 1px, #0d1526 1px);
+      background-size: 18px 18px;
+      border-radius: 10px;
+      border: 1px dashed rgba(56, 189, 248, 0.35);
+      cursor: crosshair;
+      touch-action: none;
+    }
+
+    .ifpd-dock {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      padding: 12px 14px;
+      background: #0f172a;
+      border-top: 1px solid #1e293b;
+    }
+
+    .dock-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #cbd5e1;
+      padding: 8px 6px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: inherit;
+    }
+
+    .dock-btn.active, .dock-btn:hover {
+      background: var(--primary);
+      color: white;
+      border-color: #60a5fa;
+    }
+
+    .ifpd-chin {
+      text-align: center;
+      padding-top: 8px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #94a3b8;
+    }
+
+    /* Section Commons */
+    section {
+      padding: 84px 0;
+    }
+
+    .sec-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 50px;
+    }
+
+    .sec-kicker {
+      display: inline-block;
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 8px;
+    }
+
+    .sec-header h2 {
+      font-size: 35px;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+      margin-bottom: 12px;
+    }
+
+    .sec-header p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    /* Proportional Screen Size Visualizer */
+    .size-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .size-tab {
+      padding: 12px 24px;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background: white;
+      font-weight: 700;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: inherit;
+    }
+
+    .size-tab.active {
+      border-color: var(--primary);
+      background: #eff6ff;
+      color: var(--primary);
+    }
+
+    .visualizer-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 38px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .scale-stage {
+      background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%);
+      border-radius: 18px;
+      height: 290px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px;
+    }
+
+    .scale-panel {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      border: 4px solid #334155;
+      border-radius: 10px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 18px 35px rgba(15, 23, 42, 0.25);
+      width: 210px;
+      height: 122px;
+    }
+
+    .scale-panel strong {
+      font-size: 22px;
+      letter-spacing: -0.5px;
+    }
+
+    .scale-panel span {
+      font-size: 11px;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    .scale-caption {
+      position: absolute;
+      bottom: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 22px 0 26px;
+    }
+
+    .spec-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 13px 15px;
+      border-radius: 12px;
+    }
+
+    .spec-card small {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .spec-card strong {
+      font-size: 14.5px;
+      color: var(--text-main);
+    }
+
+    /* Product Ecosystem Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .eco-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px;
+      transition: 0.25s ease;
+    }
+
+    .eco-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.07);
+      border-color: #93c5fd;
+    }
+
+    .eco-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin-bottom: 18px;
+    }
+
+    .eco-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .eco-card p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .eco-list {
+      list-style: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .eco-list li {
+      padding: 5px 0;
+    }
+
+    /* Comparison Table */
+    .compare-wrap {
+      overflow-x: auto;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: white;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14.5px;
+    }
+
+    th, td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #0f172a;
+      color: white;
+      font-weight: 700;
+    }
+
+    th.highlight-col {
+      background: var(--primary);
+    }
+
+    td.highlight-col {
+      background: #eff6ff;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+
+    /* Quote & WhatsApp Form */
+    .contact-panel {
+      background: linear-gradient(135deg, #060b19 0%, #172554 100%);
+      border-radius: 26px;
+      padding: 46px;
+      color: white;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+      font-size: 15px;
+    }
+
+    .contact-details div {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 12px 16px;
+      border-radius: 12px;
+    }
+
+    .quote-card {
+      background: white;
+      color: var(--text-main);
+      border-radius: 20px;
+      padding: 30px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .field input, .field select, .field textarea {
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--primary);
+    }
+
+    .btn-whatsapp {
+      background: #16a34a;
+      color: white;
+      width: 100%;
+      padding: 14px;
+      font-size: 15px;
+      margin-top: 4px;
+    }
+
+    .btn-whatsapp:hover {
+      background: #15803d;
+    }
+
+    /* Footer */
+    footer {
+      background: #060b19;
+      color: #94a3b8;
+      padding: 54px 0 28px;
+      font-size: 14px;
+    }
+
+    .footer-cols {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    footer h4 {
+      color: white;
+      margin-bottom: 14px;
+      font-size: 15.5px;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer ul li {
+      margin-bottom: 8px;
+    }
+
+    footer ul li a:hover {
+      color: #38bdf8;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 940px) {
+      .hero-grid, .visualizer-box, .contact-panel {
+        grid-template-columns: 1fr;
+      }
+      .grid-3, .footer-cols {
+        grid-template-columns: 1fr 1fr;
+      }
+      .nav-menu {
+        display: none;
+      }
+      .mobile-btn {
+        display: block;
+      }
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grid-3, .footer-cols, .form-row, .spec-grid, .hero-specs-row {
+        grid-template-columns: 1fr;
+      }
+      .contact-panel {
+        padding: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-strip">
+    Direct Manufacturer Pricing from <strong>DigitalNextGen</strong> — Pan-India Delivery, Wall Installation &amp; 3-Year On-Site Warranty
+  </div>
+
+  <!-- Navbar -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="logo">
+        <div class="logo-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" />
+            <line x1="8" y1="21" x2="16" y2="21" />
+            <line x1="12" y1="17" x2="12" y2="21" />
+          </svg>
+        </div>
+        <div class="logo-text">Digital<span>NextGen</span></div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#sizes">Panel Sizes</a>
+        <a href="#ecosystem">Products</a>
+        <a href="#compare">Why IFPD</a>
+        <a href="#contact">Get Quote</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <a href="#contact" class="btn btn-primary">Request Factory Quote</a>
+        <button class="mobile-btn" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill-badge">⚡ 4K UHD Zero-Bonding Interactive Displays</div>
+        <h1>Next-Gen <span>Interactive Flat Panels</span> for Smart Classrooms &amp; Offices</h1>
+        <p class="hero-sub">
+          DigitalNextGen engineers ultra-responsive 4K Interactive Flat Panels (65" to 98"), Windows OPS Modules, Digital Podiums, and Kiosks — built for lag-free writing and hybrid teaching.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">Get Best Factory Price →</a>
+          <a href="#sizes" class="btn btn-ghost">Compare 65" – 98" Sizes</a>
+        </div>
+
+        <div class="hero-specs-row">
+          <div class="hero-spec">
+            <strong>4K UHD</strong>
+            <span>Anti-Glare Mohs-7 Glass</span>
+          </div>
+          <div class="hero-spec">
+            <strong>40-Point</strong>
+            <span>Multi-Touch IR Precision</span>
+          </div>
+          <div class="hero-spec">
+            <strong>Dual OS</strong>
+            <span>Android 14 + Windows OPS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Interactive 4K Panel Simulator -->
+      <div>
+        <div class="ifpd-bezel">
+          <div class="ifpd-screen">
+            <div class="ifpd-topbar">
+              <div><span class="status-dot"></span>DigitalNextGen OS 14.0 • 4K Live Demo</div>
+              <div>Try Drawing Below ✍️</div>
+            </div>
+
+            <div class="ifpd-stage" id="simStage">
+              <div class="wb-toolbar">
+                <div class="color-dots">
+                  <span style="color:#94a3b8; font-weight:700;">Pen:</span>
+                  <div class="c-dot active" style="background:#38bdf8;" onclick="setPen('#38bdf8', this)"></div>
+                  <div class="c-dot" style="background:#facc15;" onclick="setPen('#facc15', this)"></div>
+                  <div class="c-dot" style="background:#4ade80;" onclick="setPen('#4ade80', this)"></div>
+                  <div class="c-dot" style="background:#f472b6;" onclick="setPen('#f472b6', this)"></div>
+                </div>
+                <button class="clear-wb" onclick="clearCanvas()">Clear Board</button>
+              </div>
+              <canvas id="liveBoard"></canvas>
+            </div>
+
+            <div class="ifpd-dock">
+              <button class="dock-btn active" onclick="setSimTab('board', this)">✍️ Whiteboard</button>
+              <button class="dock-btn" onclick="setSimTab('cast', this)">📡 4-Way Cast</button>
+              <button class="dock-btn" onclick="setSimTab('os', this)">💻 Dual OS</button>
+              <button class="dock-btn" onclick="setSimTab('studio', this)">🎥 Studio Cam</button>
+            </div>
+          </div>
+          <div class="ifpd-chin">DIGITALNEXTGEN</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Screen Size Configurator -->
+  <section id="sizes">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-kicker">Interactive Size Guide</span>
+        <h2>Select the Ideal Panel Size for Your Room</h2>
+        <p>Click any screen size below to see proportional scale, room capacity, and technical hardware specs.</p>
+      </div>
+
+      <div class="size-tabs">
+        <button class="size-tab active" onclick="updateSize('65', this)">65 Inch</button>
+        <button class="size-tab" onclick="updateSize('75', this)">75 Inch (Bestseller)</button>
+        <button class="size-tab" onclick="updateSize('86', this)">86 Inch</button>
+        <button class="size-tab" onclick="updateSize('98', this)">98 Inch</button>
+      </div>
+
+      <div class="visualizer-box">
+        <div class="scale-stage">
+          <div class="scale-panel" id="scalePanel">
+            <strong id="panelLabel">65" 4K</strong>
+            <span>DigitalNextGen Pro</span>
+          </div>
+          <div class="scale-caption" id="scaleDimension">Display Area: 1428 × 803 mm • Ideal for 25–35 Students</div>
+        </div>
+
+        <div>
+          <h3 id="sizeHeading" style="font-size: 27px; margin-bottom: 10px;">DigitalNextGen Pro 65" 4K IFPD</h3>
+          <p id="sizeSummary" style="color: var(--text-muted); font-size: 15px;">
+            Compact, crystal-clear 4K interactive display designed for coaching classrooms, clinics, and executive meeting rooms.
+          </p>
+
+          <div class="spec-grid">
+            <div class="spec-card">
+              <small>Resolution &amp; Brightness</small>
+              <strong>3840×2160 (4K) • 450 Nits</strong>
+            </div>
+            <div class="spec-card">
+              <small>RAM &amp; Storage</small>
+              <strong id="sizeRam">8GB RAM / 128GB ROM</strong>
+            </div>
+            <div class="spec-card">
+              <small>Glass &amp; Touch</small>
+              <strong>4mm Anti-Glare • 40-Point Touch</strong>
+            </div>
+            <div class="spec-card">
+              <small>Audio &amp; Ports</small>
+              <strong>2×20W Front Speakers • Type-C</strong>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" id="sizeCta" onclick="selectProductInForm('65 Inch Interactive Flat Panel')">
+            Get Quotation for 65" Panel →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complete Hardware & Software Ecosystem -->
+  <section id="ecosystem" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-kicker">Complete Product Range</span>
+        <h2>Built for Classrooms, Studios &amp; Enterprises</h2>
+        <p>Every DigitalNextGen product undergoes strict multi-stage quality control and burn-in testing before dispatch.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="eco-card">
+          <div class="eco-icon">🖥️</div>
+          <h3>Interactive Flat Panels</h3>
+          <p>A+ grade commercial LED panels with zero-bonding technology, low blue light eye-care, and 50,000+ hours life.</p>
+          <ul class="eco-list">
+            <li>✓ Available in 65", 75", 86" &amp; 98"</li>
+            <li>✓ Dual-tip magnetic stylus pens included</li>
+            <li>✓ Instant QR code notes sharing</li>
+          </ul>
+        </div>
+
+        <div class="eco-card">
+          <div class="eco-icon">💻</div>
+          <h3>Windows OPS &amp; Digital Podiums</h3>
+          <p>Slot-in Intel Core i5/i7 OPS mini PCs, motorized floor stands, and heavy-duty smart steel podiums.</p>
+          <ul class="eco-list">
+            <li>✓ Cable-free slide-in OPS installation</li>
+            <li>✓ Movable lockable heavy-duty stands</li>
+            <li>✓ Commercial touch kiosks &amp; standees</li>
+          </ul>
+        </div>
+
+        <div class="eco-card">
+          <div class="eco-icon">🎥</div>
+          <h3>Hybrid Studio &amp; Software</h3>
+          <p>Complete YouTube &amp; app teaching studio setup with 4K PTZ auto-tracking cameras and smart whiteboard suite.</p>
+          <ul class="eco-list">
+            <li>✓ One-click screen &amp; voice recording</li>
+            <li>✓ 4-device wireless screen casting</li>
+            <li>✓ Built-in math, 3D &amp; PDF annotation tools</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projector vs DigitalNextGen IFPD Comparison -->
+  <section id="compare">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-kicker">Smart Upgrade</span>
+        <h2>Why Institutions Switch to DigitalNextGen</h2>
+        <p>See how a DigitalNextGen 4K Interactive Panel outperforms traditional projectors and whiteboards.</p>
+      </div>
+
+      <div class="compare-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Traditional Projector + Board</th>
+              <th class="highlight-col">DigitalNextGen 4K Interactive Panel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Daylight Visibility</strong></td>
+              <td>Washed out; requires dark curtains</td>
+              <td class="highlight-col">Crystal-clear 4K brightness even in full room lights</td>
+            </tr>
+            <tr>
+              <td><strong>Shadow &amp; Glare</strong></td>
+              <td>Teacher's shadow blocks the screen</td>
+              <td class="highlight-col">Zero shadow + Anti-glare toughened glass</td>
+            </tr>
+            <tr>
+              <td><strong>Maintenance Cost</strong></td>
+              <td>Frequent lamp replacement &amp; calibration</td>
+              <td class="highlight-col">Zero maintenance for 50,000+ hours</td>
+            </tr>
+            <tr>
+              <td><strong>Built-in Computer &amp; Touch</strong></td>
+              <td>Needs external laptop &amp; extra wires</td>
+              <td class="highlight-col">Built-in Android + Windows OPS + 40-Point Touch</td>
+            </tr>
+            <tr>
+              <td><strong>Notes Saving &amp; Recording</strong></td>
+              <td>Erased forever after class</td>
+              <td class="highlight-col">Save as PDF, share via QR code &amp; record lectures</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Instant WhatsApp Quotation -->
+  <section id="contact" style="padding-top: 20px;">
+    <div class="container">
+      <div class="contact-panel">
+        <div>
+          <div class="pill-badge">Direct Factory Inquiry</div>
+          <h2 style="font-size: 34px; line-height: 1.2; margin-bottom: 14px;">Get Price List, Brochure &amp; Live Demo</h2>
+          <p style="color: #cbd5e1; font-size: 15.5px;">
+            Connect directly with the DigitalNextGen team for institutional pricing, dealer partnerships, or technical specifications.
+          </p>
+
+          <!-- APNA NUMBER AUR EMAIL YAHAN UPDATE KAREIN -->
+          <div class="contact-details">
+            <div>🌐 <strong>Website:</strong> www.digitalnextgen.shop</div>
+            <div>📧 <strong>Email:</strong> info@digitalnextgen.shop</div>
+            <div>📞 <strong>Phone / WhatsApp:</strong> +91-98XXXXXXXX</div>
+            <div>📍 <strong>Headquarters:</strong> Delhi NCR, India (Pan-India Supply)</div>
+          </div>
+        </div>
+
+        <div class="quote-card">
+          <h3 style="font-size: 21px; margin-bottom: 16px;">Request Instant Quotation</h3>
+          <form onsubmit="sendWhatsAppQuote(event)">
+            <div class="form-row">
+              <div class="field">
+                <label>Your Name *</label>
+                <input type="text" id="qName" placeholder="Enter your name" required />
+              </div>
+              <div class="field">
+                <label>Mobile / WhatsApp *</label>
+                <input type="tel" id="qPhone" placeholder="10-digit mobile number" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label>School / Institute / Company</label>
+                <input type="text" id="qOrg" placeholder="Organization name" />
+              </div>
+              <div class="field">
+                <label>Select Product *</label>
+                <select id="qProduct">
+                  <option value="75 Inch Interactive Flat Panel">75" 4K Interactive Flat Panel</option>
+                  <option value="65 Inch Interactive Flat Panel">65" 4K Interactive Flat Panel</option>
+                  <option value="86 Inch Interactive Flat Panel">86" 4K Interactive Flat Panel</option>
+                  <option value="98 Inch Interactive Flat Panel">98" 4K Interactive Flat Panel</option>
+                  <option value="Windows OPS / Digital Podium / Kiosk">Windows OPS / Podium / Kiosk</option>
+                  <option value="Dealer / Bulk Order">Dealer / Bulk Order Inquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>City &amp; Quantity Required</label>
+              <textarea id="qCity" rows="2" placeholder="e.g. New Delhi, 2 Panels"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp">
+              💬 Send Inquiry on WhatsApp &amp; Get Quote
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <div class="logo" style="color: white; margin-bottom: 12px;">
+            <div class="logo-mark">DN</div>
+            <div class="logo-text">Digital<span>NextGen</span></div>
+          </div>
+          <p>Manufacturer &amp; solution provider of 4K Interactive Flat Panels, OPS Mini PCs, Digital Podiums, Kiosks, and Smart Classroom Technologies.</p>
+        </div>
+
+        <div>
+          <h4>Interactive Panels</h4>
+          <ul>
+            <li><a href="#sizes">65" 4K Smart Panel</a></li>
+            <li><a href="#sizes">75" 4K Smart Panel</a></li>
+            <li><a href="#sizes">86" 4K Smart Panel</a></li>
+            <li><a href="#sizes">98" Auditorium Panel</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#ecosystem">Smart Classrooms</a></li>
+            <li><a href="#ecosystem">YouTube Hybrid Studios</a></li>
+            <li><a href="#ecosystem">Corporate Boardrooms</a></li>
+            <li><a href="#ecosystem">Self-Service Kiosks</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact DigitalNextGen</h4>
+          <ul>
+            <li>www.digitalnextgen.shop</li>
+            <li>info@digitalnextgen.shop</li>
+            <li>Delhi NCR, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DigitalNextGen. All Rights Reserved.</span>
+        <span>Official Portal: digitalnextgen.shop</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Live Interactive Drawing Whiteboard inside Hero Panel
+    let penColor = '#38bdf8';
+    let isDrawing = false;
+
+    function initCanvas() {
+      const canvas = document.getElementById('liveBoard');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      canvas.width = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+
+      // Welcome hint drawn on board
+      ctx.font = '600 15px Plus Jakarta Sans, sans-serif';
+      ctx.fillStyle = 'rgba(148, 163, 184, 0.75)';
+      ctx.fillText('✍️ Draw or write here with your mouse / finger...', 20, 36);
+
+      function getPos(e) {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: clientX - rect.left, y: clientY - rect.top };
+      }
+
+      function start(e) {
+        isDrawing = true;
+        const p = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+      }
+
+      function move(e) {
+        if (!isDrawing) return;
+        e.preventDefault();
+        const p = getPos(e);
+        ctx.lineWidth = 3;
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = penColor;
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      }
+
+      function stop() {
+        isDrawing = false;
+      }
+
+      canvas.addEventListener('mousedown', start);
+      canvas.addEventListener('mousemove', move);
+      window.addEventListener('mouseup', stop);
+
+      canvas.addEventListener('touchstart', start, { passive: false });
+      canvas.addEventListener('touchmove', move, { passive: false });
+      canvas.addEventListener('touchend', stop);
+    }
+
+    function setPen(color, el) {
+      penColor = color;
+      document.querySelectorAll('.c-dot').forEach(d => d.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    function clearCanvas() {
+      const canvas = document.getElementById('liveBoard');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+    // 2. Hero Panel Dock Tabs
+    function setSimTab(mode, btn) {
+      document.querySelectorAll('.dock-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const stage = document.getElementById('simStage');
+
+      if (mode === 'board') {
+        stage.innerHTML = `
+          <div class="wb-toolbar">
+            <div class="color-dots">
+              <span style="color:#94a3b8; font-weight:700;">Pen:</span>
+              <div class="c-dot active" style="background:#38bdf8;" onclick="setPen('#38bdf8', this)"></div>
+              <div class="c-dot" style="background:#facc15;" onclick="setPen('#facc15', this)"></div>
+              <div class="c-dot" style="background:#4ade80;" onclick="setPen('#4ade80', this)"></div>
+              <div class="c-dot" style="background:#f472b6;" onclick="setPen('#f472b6', this)"></div>
+            </div>
+            <button class="clear-wb" onclick="clearCanvas()">Clear Board</button>
+          </div>
+          <canvas id="liveBoard"></canvas>
+        `;
+        setTimeout(initCanvas, 30);
+      } else if (mode === 'cast') {
+        stage.innerHTML = `
+          <div style="padding: 16px; color: white;">
+            <h3 style="font-size: 19px; margin-bottom: 8px; color: #38bdf8;">📡 4-Device Wireless Screen Cast</h3>
+            <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 16px;">Mirror up to 4 Windows, Mac, Android, or iOS screens simultaneously with two-way touch control.</p>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:12.5px;">
+              <div style="background:#1e293b; padding:14px; border-radius:10px; border:1px solid #334155;">💻 Teacher Laptop (HDMI/Cast)</div>
+              <div style="background:#1e293b; padding:14px; border-radius:10px; border:1px solid #334155;">📱 Student Android Tablet</div>
+              <div style="background:#1e293b; padding:14px; border-radius:10px; border:1px solid #334155;">🍏 iPad / MacBook AirPlay</div>
+              <div style="background:#1e293b; padding:14px; border-radius:10px; border:1px solid #334155;">📊 Live Quiz &amp; Poll Screen</div>
+            </div>
+          </div>
+        `;
+      } else if (mode === 'os') {
+        stage.innerHTML = `
+          <div style="padding: 16px; color: white;">
+            <h3 style="font-size: 19px; margin-bottom: 8px; color: #38bdf8;">💻 Dual OS: Android 14 + Windows 11 OPS</h3>
+            <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 16px;">Switch effortlessly between built-in Android OS and slide-in Intel Core i5/i7 Windows OPS module.</p>
+            <div style="background:#1e293b; padding:16px; border-radius:12px; border:1px solid #38bdf8;">
+              <strong style="color:#4ade80; display:block; margin-bottom:6px;">● Active Slot-In OPS Ready</strong>
+              <span style="font-size:13px; color:#cbd5e1;">Run MS Office, 3D Science Simulations, YouTube Live, and Browser Tools without external cables.</span>
+            </div>
+          </div>
+        `;
+      } else if (mode === 'studio') {
+        stage.innerHTML = `
+          <div style="padding: 16px; color: white;">
+            <h3 style="font-size: 19px; margin-bottom: 8px; color: #38bdf8;">🎥 Hybrid Classroom &amp; YouTube Studio</h3>
+            <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 16px;">Pair DigitalNextGen IFPD with 4K auto-tracking camera and array mics for crisp online classes.</p>
+            <div style="background:#1e293b; padding:16px; border-radius:12px; border:1px solid #334155; font-size:13px; color:#facc15;">
+              ⏺ Built-in 1-Tap Screen Recorder captures board writing + teacher audio in Full HD MP4.
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    // 3. Proportional Screen Size Visualizer
+    const sizeData = {
+      '65': {
+        w: '210px', h: '122px', label: '65" 4K',
+        dim: 'Display Area: 1428 × 803 mm • Ideal for 25–35 Students',
+        head: 'DigitalNextGen Pro 65" 4K IFPD',
+        sum: 'Compact, crystal-clear 4K interactive display designed for coaching classrooms, clinics, and executive meeting rooms.',
+        ram: '8GB RAM / 128GB ROM',
+        cta: 'Get Quotation for 65" Panel →',
+        opt: '65 Inch Interactive Flat Panel'
+      },
+      '75': {
+        w: '248px', h: '144px', label: '75" 4K',
+        dim: 'Display Area: 1650 × 928 mm • Ideal for 40–60 Students',
+        head: 'DigitalNextGen Pro 75" 4K IFPD (Most Popular)',
+        sum: 'Our #1 bestseller for schools and YouTube teaching studios. Wide 178° viewing angle ensures back-benchers see every detail clearly.',
+        ram: '8GB RAM / 128GB ROM',
+        cta: 'Get Quotation for 75" Panel →',
+        opt: '75 Inch Interactive Flat Panel'
+      },
+      '86': {
+        w: '286px', h: '166px', label: '86" 4K',
+        dim: 'Display Area: 1895 × 1066 mm • Ideal for 60–100 Students',
+        head: 'DigitalNextGen Max 86" 4K IFPD',
+        sum: 'Expansive 86-inch 4K canvas perfect for split-screen teaching, large lecture halls, and corporate conference rooms.',
+        ram: '8GB / 16GB RAM • 128GB / 256GB',
+        cta: 'Get Quotation for 86" Panel →',
+        opt: '86 Inch Interactive Flat Panel'
+      },
+      '98': {
+        w: '325px', h: '188px', label: '98" 4K',
+        dim: 'Display Area: 2158 × 1214 mm • Ideal for 100+ Auditorium',
+        head: 'DigitalNextGen Ultra 98" 4K IFPD',
+        sum: 'Massive cinema-scale interactive display engineered for auditoriums, seminar halls, and command centers.',
+        ram: '16GB RAM / 256GB ROM',
+        cta: 'Get Quotation for 98" Panel →',
+        opt: '98 Inch Interactive Flat Panel'
+      }
+    };
+
+    function updateSize(sz, btn) {
+      document.querySelectorAll('.size-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      const d = sizeData[sz];
+      const box = document.getElementById('scalePanel');
+      box.style.width = d.w;
+      box.style.height = d.h;
+      document.getElementById('panelLabel').textContent = d.label;
+      document.getElementById('scaleDimension').textContent = d.dim;
+      document.getElementById('sizeHeading').textContent = d.head;
+      document.getElementById('sizeSummary').textContent = d.sum;
+      document.getElementById('sizeRam').textContent = d.ram;
+      const cta = document.getElementById('sizeCta');
+      cta.textContent = d.cta;
+      cta.setAttribute('onclick', `selectProductInForm('${d.opt}')`);
+    }
+
+    function selectProductInForm(val) {
+      document.getElementById('qProduct').value = val;
+    }
+
+    // 4. WhatsApp Quotation Redirect
+    function sendWhatsAppQuote(e) {
+      e.preventDefault();
+      const name = document.getElementById('qName').value.trim();
+      const phone = document.getElementById('qPhone').value.trim();
+      const org = document.getElementById('qOrg').value.trim() || 'Not specified';
+      const product = document.getElementById('qProduct').value;
+      const city = document.getElementById('qCity').value.trim() || 'Not specified';
+
+      // APNA WHATSAPP NUMBER YAHAN DALEIN (91 ke saath, bina + ke)
+      const companyWhatsApp = '919800000000';
+
+      const msg = `Hello DigitalNextGen Team,%0A%0AI want a quotation for:%0A• *Product:* ${encodeURIComponent(product)}%0A• *Name:* ${encodeURIComponent(name)}%0A• *Phone:* ${encodeURIComponent(phone)}%0A• *Organization:* ${encodeURIComponent(org)}%0A• *City/Qty:* ${encodeURIComponent(city)}`;
+
+      window.open(`https://wa.me/${companyWhatsApp}?text=${msg}`, '_blank');
+    }
+
+    function toggleMenu() {
+      const m = document.getElementById('navMenu');
+      m.style.display = m.style.display === 'flex' ? 'none' : 'flex';
+      m.style.flexDirection = 'column';
+      m.style.position = 'absolute';
+      m.style.top = '76px';
+      m.style.left = '0';
+      m.style.right = '0';
+      m.style.background = 'white';
+      m.style.padding = '20px';
+      m.style.borderBottom = '1px solid #e2e8f0';
+    }
+
+    window.addEventListener('load', initCanvas);
+  </script>
+</body>
+</html>
